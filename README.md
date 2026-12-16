@@ -104,17 +104,17 @@ report.
 
 ### Slippi
 
-Online play is Slippi Direct, and it is off unless the VPK is built with
-`-EnableSlippi`. A normal Release build has no online menus.
+Online play is Slippi Direct. The VPK on the Releases page includes it. If you
+build your own, pass `-EnableSlippi`, or the build has no online menus.
 
-With that flag, **1P Mode** gains **Online Play**. Two Vitas connect directly
+With Slippi built in, **1P Mode** gains **Online Play**. Two Vitas connect directly
 and play a 1v1. Online play needs both games to simulate the match the same
-way, so the flag also turns on GameCube-exact floating point. Building that
+way, so `-EnableSlippi` also turns on GameCube-exact floating point. Building that
 needs Linux, macOS, or WSL: the Windows VitaSDK GCC cannot load the plugin,
 and the host needs a C++ compiler plus GMP headers.
 
-This is early. Expect desyncs and disconnects. Local play does not need the
-flag.
+This is early. Expect desyncs and disconnects. Local play does not need
+Slippi.
 
 ### Shader compilation and stutter
 
@@ -213,8 +213,7 @@ proprietary modules or personal information.
 
 ## Scope
 
-Slippi on Vita is Direct play only, and only in a build made with
-`-EnableSlippi`. Rollback netplay is not implemented. The desktop launcher,
+Slippi on Vita is Direct play only. Rollback netplay is not implemented. The desktop launcher,
 settings overlay, custom soundtrack streaming and PC cheat toggles are
 PC-only. The inherited [PC README](README-PC.md) and [roadmap](ROADMAP.md)
 describe the upstream PC project, not promises for this port.
